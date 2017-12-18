@@ -31,6 +31,10 @@ WSDL Process --> BPEL Process --> BPEL Invoke
 
 WSDL Operation -> WSDL Process ->BPEL Process ->BPEL Invoke -> Java Method
 
+BPEL Process --> BPEL Invoke --> WSDL operation
+
+BPEL Process --> BPEL Invoke
+
 # **Objects created which are required only for transactions :**
 
 BPEL Process
