@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.uc.oraclebpel.2.1 wiki!
+Welcome to the com.castsoftware.uc.oraclebpel.2.1.1 wiki!
 
 BPEL Extension implemented based on Oracle BPEL2.0 Home Welcome to the BPEL-Extension-Description-Page wiki! Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users 'BPEL Extension' by IT professionals experienced in operating CAST AIP platform for Application analysis.
 
@@ -9,7 +9,7 @@ The Extension should be used in the following situations: AI Admins who need to 
 A BPEL process specifies in which order Web services should be invoked. It means A BPEL process receives a request and to full fill this invokes the involved Web services and then respond back to caller. It’s also possible a Web service can depend on the previous invokes also.
 
 # **Version**
-* Version 2.1
+* Version 2.1.1
 
 # **Use Cases**
 * Technology: BPEL
